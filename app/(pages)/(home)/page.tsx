@@ -304,7 +304,7 @@ export default function HomePage() {
             {/* Corner 2: Bottom-Right Robotic Image (robotic home 2) */}
             <div
               ref={bottomRightImageRef}
-              className="absolute bottom-[12vh] md:bottom-6 lg:bottom-8 right-5 md:right-12 lg:right-16 xl:right-20 z-[15] pointer-events-none"
+              className="absolute bottom-[17vh] md:bottom-6 lg:bottom-8 right-5 md:right-12 lg:right-16 xl:right-20 z-[15] pointer-events-none"
               style={{ opacity: 0 }}
             >
               <div className="relative w-[27vw] md:w-[114px] lg:w-[134px] xl:w-[150px] [mask-image:linear-gradient(to_bottom,black_73%,rgba(0,0,0,0.6)_89%,transparent_100%)] md:[mask-image:linear-gradient(to_bottom,black_53%,rgba(0,0,0,0.72)_73%,rgba(0,0,0,0.22)_88%,transparent_100%)]">
