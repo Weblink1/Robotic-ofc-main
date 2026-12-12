@@ -254,7 +254,7 @@ const GALLERY_ITEMS: GalleryMediaItem[] = [
   {
     id: 20,
     type: "image",
-    src: "/assets/robotic/gallery/web/im20.webp",
+    src: "/assets/robotic/gallery/web/im21.webp",
     width: 933,
     height: 1400,
     aspectRatio: "933 / 1400",
